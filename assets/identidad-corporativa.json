@@ -1,0 +1,87 @@
+{
+  "source": {
+    "repository": "casz56/Planeador-Comercial",
+    "path": "index.html",
+    "sourceUrl": "https://github.com/casz56/Planeador-Comercial/blob/main/index.html",
+    "rawUrl": "https://raw.githubusercontent.com/casz56/Planeador-Comercial/main/index.html",
+    "fileBlobSha": "02cf9dc161cedb3c817f54e701ee7e3f1ddcbf66",
+    "retrievedAt": "2026-12-02",
+    "extraction": "PNG originales extraídos sin transformación de las constantes data:image/png;base64 del HTML del planeador."
+  },
+  "assets": [
+    {
+      "file": "infihuila-isotipo-original.png",
+      "sourceUrl": "https://github.com/casz56/Planeador-Comercial/blob/main/index.html",
+      "rawUrl": "https://raw.githubusercontent.com/casz56/Planeador-Comercial/main/index.html",
+      "sourceConstant": "REPORT_UI_ISO_DATA",
+      "sourceSelector": ".sidebar-brand.sidebar-brand-isologo > img",
+      "width": 384,
+      "height": 384,
+      "bytes": 30060,
+      "sha256": "a62bee831b79b8a2dd4bdf16a6584267f70a13eee8445ffdb3c1069245ce9bf0"
+    },
+    {
+      "file": "infihuila-logo-horizontal-original.png",
+      "sourceUrl": "https://github.com/casz56/Planeador-Comercial/blob/main/index.html",
+      "rawUrl": "https://raw.githubusercontent.com/casz56/Planeador-Comercial/main/index.html",
+      "sourceConstant": "REPORT_UI_LOGO_DATA",
+      "sourceSelector": ".auth-brand img.auth-logo-v31",
+      "width": 1128,
+      "height": 320,
+      "bytes": 79883,
+      "sha256": "2f88319834f659c2c22338f4c2c56c2a9d25db108f0dc950b542b23908450f81"
+    },
+    {
+      "file": "infihuila-logo-horizontal-pdf-original.png",
+      "sourceUrl": "https://github.com/casz56/Planeador-Comercial/blob/main/index.html",
+      "rawUrl": "https://raw.githubusercontent.com/casz56/Planeador-Comercial/main/index.html",
+      "sourceConstant": "REPORT_PDF_LOGO_DATA",
+      "sourceSelector": null,
+      "width": 320,
+      "height": 95,
+      "bytes": 9188,
+      "sha256": "d0db299285441c9d91f4242a5e45478bbf2c3603b0475563b50edd1972be838e"
+    }
+  ],
+  "css": {
+    "tokens": {
+      "--brand-teal": "#006c72",
+      "--brand-teal-700": "#00585d",
+      "--brand-teal-900": "#003f43",
+      "--brand-lime": "#ccd400",
+      "--brand-lime-soft": "#f6f8c8",
+      "--canvas": "#f4f6f6",
+      "--surface": "#fff",
+      "--surface-muted": "#f8fafa",
+      "--border": "#dde5e6",
+      "--border-soft": "#eaf0f0",
+      "--text": "#172033",
+      "--text-muted": "#687386",
+      "--danger": "#b42318",
+      "--warning": "#946200",
+      "--success": "#067647",
+      "--focus": "rgba(0,108,114,.18)",
+      "--sidebar": "248px",
+      "--sidebar-collapsed": "72px",
+      "--topbar": "68px",
+      "--radius": "12px",
+      "--shadow": "0 8px 24px rgba(16,24,40,.06)"
+    },
+    "fontFamily": "\"Tw Cen MT\",\"TW Cen MT\",\"Century Gothic\",\"Avenir Next\",\"Trebuchet MS\",Arial,sans-serif",
+    "fontNote": "No @font-face ni enlace de fuente externa en index.html; la pila utiliza las fuentes instaladas en el dispositivo.",
+    "responsiveSidebar": {
+      "media": "(max-width:1250px)",
+      "--sidebar": "220px"
+    },
+    "logoRendering": {
+      "horizontal": "width:min(315px,88%); height:auto; object-fit:contain",
+      "sidebarIsotype": "width:45px; height:45px; object-fit:contain",
+      "collapsedSidebarIsotype": "width:42px; height:42px"
+    }
+  },
+  "deliveredFiles": {
+    "infihuila-isotipo.png": "infihuila-isotipo-original.png",
+    "infihuila-logo-horizontal.png": "infihuila-logo-horizontal-pdf-original.png",
+    "infihuila-logo-blanco.png": "infihuila-logo-horizontal-original.png"
+  }
+}
